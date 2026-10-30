@@ -102,9 +102,7 @@ def fetch_notion_hosts():
 
         selected = lines[:NOTION_HOSTS_MAX_LINES]
         content = (
-            f"# notion (from hosts.notionfaster.org, 前 {len(selected)} 行)\n"
-            + "\n".join(selected)
-            + "\n"
+            f"# notion (from hosts.notionfaster.org)\n" + "\n".join(selected) + "\n"
         )
         print(f"Notion hosts 获取成功，取前 {len(selected)} 条: {selected}")
         return content
